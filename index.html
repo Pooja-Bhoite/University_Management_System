@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University website Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+</head>
+<body>
+    <section class="header">
+           <nav>
+            <a href="index.html"><img src="images/logo.jpg" alt="logo not found" height="70px"></a>
+             <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="">Home</a></li>
+                    <li><a href="">About</a></li>
+                    <li><a href="">Course</a></li>
+                    <li><a href="">Blog</a></li>
+                    <li><a href="">Contact</a></li>
+                </ul>
+             </div>
+             <i class="fa fa-bars" onclick="showMenu()"></i>
+
+           </nav>
+           <div class="text-box">
+            <h1>Global Horizons University...
+               <h3>Where Knowledge Meets Excellence</h3>
+            </h1>
+            <p>Welcome to Global Horizons University, the world’s biggest and most prestigious institution dedicated <br> With a sprawling campus facilities and diverse academic programs, our students to achieve their highest potential and make a global impact</p>
+            <a href=""class="hero-btn">Visit us To know More</a>
+           </div>
+    </section>
+
+
+    <!--------Course----------->
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p> We offer the courses are Intermediate program,undergraduate Degrees,Postgraduated Studies</p>
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Intermediate courses in Science, Commerce, and Arts course are available.</p>
+            </div>
+
+            
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Bachelor’s programs like Engineering,BCA,BSC,Bcom,BBA are available</p>
+            </div>
+
+          
+            <div class="course-col">
+                <h3>Post Graduation</h3>
+                <p>We offer Data Science,MBA,MCA,Mcom,MSC,etc courrse are available.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-----campus----->
+    <section class="campus">
+        <h1>Our Global campus</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, excepturi.</p>
+        <div class="row">
+            <div class="campus-col">
+                <img src="images/campus.jpg">
+                <div class="layer">
+                    <h3>London</h3>
+                </div>
+            </div>
+
+            <div class="campus-col">
+                <img src="images/washington.jpg">
+                <div class="layer">
+                    <h3>Newyork</h3>
+                </div>
+            </div>
+
+            <div class="campus-col">
+                <img src="images/newyork.jpg">
+                <div class="layer">
+                    <h3>washington</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!------Facilities------->
+    <section class="facilities">
+        <h1>our Facilities</h1>
+        <p>Our University Facilities are very comfortable</p>
+          <div class="row">
+            <div class="facilities-col">
+                <img src="images/library.jpg">
+                <h3>world Class Library</h3>
+                <p>Our Library has digital resourses & research needs.</p>
+            </div>
+
+             <div class="facilities-col">
+                <img src="images/playground.jpg">
+                <h3>Largest Playground</h3>
+                <p>Spread across 50acres,ground is largest sport facility</p>
+            </div>
+
+             <div class="facilities-col">
+                <img src="images/food.jpg">
+                <h3>Tasty and healthy Food</h3>
+                <p>We offer diverse range of nutrition foods options</p>
+            </div>
+          </div>
+    </section>
+
+    <!----testimonials------>
+    <section class="testimonials">
+        <h1>What Our Student Says</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, cumque!</p>
+          <div class="row">
+            <div class="testimonials-col">
+                <img src="images/user1.jpg">
+                <div>
+                    <p>Global Horizons University transformed my perspective. The exposure to global faculty and diverse peers truly broadened my horizons</p>
+                    <h3>Pooja Bhoite</h3>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+
+
+                </div>
+            </div>
+
+            <div class="testimonials-col">
+                <img src="images/user2.jpg">
+                <div>
+                    <p>The facilities are unmatched, especially the library and sports complex. It’s a perfect place to grow academically and personally</p>
+                    <h3>Prasad Bhoite</h3>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+            </div>     
+          </div>
+    </section>
+
+    <!----Call To Action-->
+    <section class="cta">
+        <h1>Enroll for our various online courses <br>Anywhere from the world</h1>
+        <a href="" class="hero-btn">CONTACT US</a>
+
+    </section>
+
+
+    <!------Footer----->
+    <hr>
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing <br> Ex beatae dignissimos amet cum quos nulla.</p>
+   <div class="icons">
+    <i class="fa fa-facebook"></i>
+    <i class="fa fa-twitter"></i>
+    <i class="fa fa-linkedin"></i>
+    <i class="fa fa-amazon"></i>
+   </div>
+    
+   <p> @ copyright Made With  <i class="fa fa-heart-o"></i>easy Tutorials </p>
+
+    </section>
+    <!---------Javascript for toggle menu---------->
+    <script>
+        var navLinks=document.getElementById("navLinks");
+
+        function showMenu(){
+            navLinks.style.right = "0";
+        }
+        function hideMenu(){
+            navLinks.style.right = "-200px";
+        }
+    </script>
+</body>
+</html>
+
